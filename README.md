@@ -34,4 +34,10 @@ python run_matched_origin_ridge.py
 
 The matched-origin Ridge output reports mean ASU validation MAPE (%) of **6.494, 8.215, 9.503, and 10.396** for horizons 24, 48, 72, and 96 h. It uses 4,023, 4,005, 3,987, and 3,969 training origins, respectively; all four horizons use the unchanged validation origins. Ridge alpha is selected on a training-only chronological holdout.
 
-The original scripts have been copied with machine-specific file paths replaced by environment variables. The source manifest records SHA-256 hashes of the staged scripts. No raw data, credentials, checkpoints, or unpublished reviewer correspondence are included.
+## Kitakyushu held-out evaluation
+
+The file `kitakyushu_reproduction_bundle.zip` contains the recorded 2021 rolling-selection script, the 2022 held-out scoring script, the frozen pre-test recipe, summaries, result JSON files, and the cached JMA GSM fixed-lead temperature fields. The original campus workbooks are available from [Figshare](https://doi.org/10.6084/m9.figshare.24978645); they are not duplicated in this repository. The bundle preserves file hashes so the public workbooks can be checked against the ones used here.
+
+The archived temperature JSON files are unmodified Open-Meteo API responses. Weather data by [Open-Meteo.com](https://open-meteo.com/), shared under [CC BY 4.0](https://open-meteo.com/en/license). Fixed-lead Previous Runs fields do not establish the exact release timestamp of each individual forecast. The bundle README gives the directory layout and requirements.
+
+The ASU scripts have been copied with machine-specific file paths replaced by environment variables. The source manifest records SHA-256 hashes of those staged scripts. No ASU load data, credentials, checkpoints, or unpublished reviewer correspondence are included.
