@@ -6,7 +6,7 @@ This repository accompanies the major-revision working manuscript **Multi-Energy
 
 The ASU analysis used a processed 2021–2023 hourly CSV received in an earlier project archive. The original download route, complete cleaning record, and permission to redistribute this processed file have not yet been established. **The ASU CSV is intentionally absent from this repository.** Do not infer that a different public Arizona State University data release is byte-identical to it.
 
-The Kitakyushu energy-station dataset is available from [Figshare, version 2](https://doi.org/10.6084/m9.figshare.24978645). Weather forecast inputs were obtained from the [Open-Meteo Previous Runs API](https://open-meteo.com/en/docs/previous-runs-api). Derived input files and cached forecasts are also absent; their issue-time provenance needs further documentation.
+The Kitakyushu energy-station dataset is available from [Figshare, version 2](https://doi.org/10.6084/m9.figshare.24978645). Weather forecast inputs were obtained from the [Open-Meteo Previous Runs API](https://open-meteo.com/en/docs/previous-runs-api). The ASU derived input files and forecast cache are absent. The Kitakyushu bundle includes its recorded weather JSON; exact issue times of individual forecasts remain unverified.
 
 For an authorized local copy of the paper's ASU processed data, set `ASU_CSV` to the processed hourly CSV and `ASU_DATED_CSV` to its timestamped alignment copy. The exact files used in the existing analysis had SHA-256 hashes `d00f3e0d14dcc13ba6e1a1e57f1157bbeee77afe45b6b19aee77a64eb1b44afb` and `c8062476ec089ec9e641b57ee7d247f12182fcc8d1ca654c17909708c0c1d3a6`, respectively. Hashes identify files; they do not establish upstream provenance or redistribution rights.
 
