@@ -1,0 +1,82 @@
+[
+  {
+    "name": "run_h24_calendar_enriched_validation.py",
+    "sha256": "6e0bdd373f9b6a097d3acfbeb22bcfb85c01830dd772bb434689577847731b33"
+  },
+  {
+    "name": "run_h24_conservative_lead_validation.py",
+    "sha256": "d3503fe78c4c55869ac07d5af03ded4e553dede770c66f9e64269a0efb0a6e16"
+  },
+  {
+    "name": "run_h24_ensemble_feedback_validation.py",
+    "sha256": "80c7bb7c124a7d7a28eaae865b53e04e38c49c64f5ec05521b76913908c7ba5a"
+  },
+  {
+    "name": "run_h24_localnorm_expert_validation.py",
+    "sha256": "128920170e7267c059293a18c042f277deababa74cd90601caf1eb3bb34972ab"
+  },
+  {
+    "name": "run_h24_multi_expert_selection_validation.py",
+    "sha256": "ad9b2ad7baca434a452996e9820d9ceaa6afb5740100c469a414b4c3680bf7a5"
+  },
+  {
+    "name": "run_h24_multiday_ridge_validation.py",
+    "sha256": "989cb446fd0afaa208c8659fa336726eb285d2e91c5ae049d274c1defdd40277"
+  },
+  {
+    "name": "run_h24_weather_aided_localnorm_validation.py",
+    "sha256": "e03e8d768b65cb7b578e015eafc5eae4550b057b0a56613ee50a00df8701b34b"
+  },
+  {
+    "name": "run_h24_weather_neural_fusion_validation.py",
+    "sha256": "737e89b82453c80c95ff49de742f68ec3f50d07d975269fcbd12aa4a5cc20830"
+  },
+  {
+    "name": "run_h48_h72_h96_conservative_lead_validation.py",
+    "sha256": "2159e7fcffbe8c4b3611ef26a28386dd6b3f7b7f4605079d592c691a4f578a10"
+  },
+  {
+    "name": "run_mt_timemixer_h24_gap_safe.py",
+    "sha256": "73c68b06a14fa4d5986a63691e5b456e0ae389ba37605594b766e122dc47a1fc"
+  },
+  {
+    "name": "run_paper_four_horizon_ablation_20261024.py",
+    "sha256": "57603f3dcd97cc14de739066dfe3ae32ef21650bfe02a36f4ccae75d46a7d7fa"
+  },
+  {
+    "name": "run_paper_multihorizon_batch.py",
+    "sha256": "8062faaa5b908670ab5f3f66abd5f9d086cfab1a6bb8129353604c57bf1c962a"
+  },
+  {
+    "name": "run_paper_popular_models_20261024.py",
+    "sha256": "3ba748ca3ba23b5214c9ad6cccdd534a86782e5dd392ea064a7f14bbe46e02ef"
+  },
+  {
+    "name": "screen_h24_archived_forecast_temperature.py",
+    "sha256": "30938565526c18fbc4ef05eb9498b39919a7bcd213a83af63d5f5f4beb460f60"
+  },
+  {
+    "name": "screen_h24_cooling_forecast_temperature.py",
+    "sha256": "11290d524fa2204bc31627366de20e78905c7f80e740e4a9660b83d7926da5e0"
+  },
+  {
+    "name": "screen_h24_local_scale_residual.py",
+    "sha256": "abf7e2708d6d5daf8d1f0e23db814057084ba987ed06c2c681b62c7a79bf779c"
+  },
+  {
+    "name": "screen_h24_solar_temperature_trainonly.py",
+    "sha256": "bbc6fdc33bc96096fc81d54123b481b3990cc952577cda86154b43515c5e7384"
+  },
+  {
+    "name": "screen_h96_leadtime_weather_robust_trainonly.py",
+    "sha256": "cf6e8c299e766cb2015d6b9460b0469ddce4ee3551fb073281650119719cc8f9"
+  },
+  {
+    "name": "screen_multihorizon_issue_weather_robust_trainonly.py",
+    "sha256": "322126ba7bad2cb2f8cd020099e703c1f57dbe4522f1dc477af5466bffecd1e0"
+  },
+  {
+    "name": "run_matched_origin_ridge.py",
+    "sha256": "a91bbe625f3abeb1e676a4ae21bcd29a8b9c6048f689df9fac8f098d776e1c6c"
+  }
+]

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+data/
+paper_multihorizon_batch/
+paper_four_horizon_ablation_20261024/
+conservative_lead_multihorizon_validation/
+four_horizon_leadweather_robust_frozen_validation/
+*.npz
+*.pt
+*.pth
+.env
