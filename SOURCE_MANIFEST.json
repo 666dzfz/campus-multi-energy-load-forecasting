@@ -1,7 +1,7 @@
 [
   {
     "name": "README.md",
-    "sha256": "088cdbb6afcdbed87d0eef0961504dd524e6cd73624b1a1022a157cca7b3e02e"
+    "sha256": "7081e464a2249da49bc37b16337575553d1172864ab92452bcf84bb3fbc78f62"
   },
   {
     "name": "h24_frozen_blend.json",
@@ -38,6 +38,10 @@
   {
     "name": "run_asu_parameter_sensitivity.py",
     "sha256": "0c4897f969e6683a3e73e7e8b3cc61f852ad06b6f5ec725e90d1c2af2b89dbc8"
+  },
+  {
+    "name": "run_fair_neural_baseline_tuning.py",
+    "sha256": "977848b53bfaa7fa5be5057678fce52d582726ae5d1e631756d1befdd07c5eb6"
   },
   {
     "name": "run_h24_calendar_enriched_validation.py",

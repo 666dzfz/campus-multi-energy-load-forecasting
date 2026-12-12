@@ -19,6 +19,7 @@ For an authorized local copy of the paper's ASU processed data, set `ASU_CSV` to
 - `run_matched_origin_ridge.py`: historical Ridge refit on the same every-fourth training origins as the neural baselines. Its verified output is `matched_origin_ridge_results.json`.
 - `run_same_weather_nlinear.py`: matched-input NLinear plus archived weather. It uses the manuscript model's complete weather-available training cohort and identical validation forecast origins. Epoch selection uses a purged, chronological training-only split. Run `--check-only` first, then run without that flag to fit the baseline. Aggregate and per-seed JSON results are provided under `same_weather_nlinear_validation/`. Per-origin prediction archives are withheld because they contain ASU target observations.
 - `run_asu_parameter_sensitivity.py`: one-factor ASU training-period sweep of loss, epsilon, L2 penalty, temperature thresholds, and fusion weight at all four horizons. Aggregate results are in `h24_parameter_sensitivity.json`, `h48_parameter_sensitivity.json`, `h72_parameter_sensitivity.json`, and `h96_parameter_sensitivity.json`. The four frozen-weight recipes required by the script are `h24_frozen_blend.json` through `h96_frozen_blend.json` in the repository root. With authorized ASU inputs set through `ASU_CSV` and `ASU_DATED_CSV`, run `python run_asu_parameter_sensitivity.py --check-only --horizons 24 48 72 96`, then choose horizons to fit. For a completed result file, `--cases loss_squared_loss` recalculates only that case and retains the other rows.
+- `run_fair_neural_baseline_tuning.py`: GRU, TimeMixer, and MT-TimeMixer tuning for both datasets and all four horizons. The ASU baselines use the same weather-complete fitting origins as the manuscript model, although these historical-input baselines do not receive its future weather features. A purged chronological split of training origins selects learning rate, weight decay, and epoch count; each selected model is refitted on every eligible origin. Run `python run_fair_neural_baseline_tuning.py --check-only` first. The default search is computationally expensive; completed candidates and seeds are resumable. ASU's later period and the Kitakyushu evaluation period have already been examined in this project, so any new scores from this script must be described as exploratory, not as fresh independent tests.
 - Other Python files are local dependencies of these entry points.
 
 ## Environment and checks
@@ -32,6 +33,9 @@ $env:ASU_CSV = 'C:\path\to\asu_processed.csv'
 $env:ASU_DATED_CSV = 'C:\path\to\asu_dated.csv'
 python run_paper_multihorizon_batch.py --check-only
 python run_matched_origin_ridge.py
+python run_fair_neural_baseline_tuning.py --check-only
+# Full grid; results are written under fair_neural_baseline_tuning/.
+python run_fair_neural_baseline_tuning.py
 ```
 
 The matched-origin Ridge output reports mean ASU validation MAPE (%) of **6.494, 8.215, 9.503, and 10.396** for horizons 24, 48, 72, and 96 h. It uses 4,023, 4,005, 3,987, and 3,969 training origins, respectively; all four horizons use the unchanged validation origins. Ridge alpha is selected on a training-only chronological holdout.
