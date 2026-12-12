@@ -33,7 +33,9 @@ from screen_h24_solar_temperature_trainonly import sun_position
 
 HERE = Path(__file__).resolve().parent
 OUT = HERE / "asu_parameter_sensitivity"
-FROZEN = HERE / "four_horizon_leadweather_blends_trainonly"
+FROZEN = (HERE / "four_horizon_leadweather_blends_trainonly"
+          if (HERE / "four_horizon_leadweather_blends_trainonly").is_dir()
+          else HERE)
 BASE_EPSILON = 0.003
 BASE_ALPHA = 1e-4
 BASE_THRESHOLDS = (18.0, 25.0, 32.0)

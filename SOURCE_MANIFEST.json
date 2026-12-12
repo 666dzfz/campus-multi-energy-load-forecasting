@@ -1,15 +1,35 @@
 [
   {
+    "name": "README.md",
+    "sha256": "088cdbb6afcdbed87d0eef0961504dd524e6cd73624b1a1022a157cca7b3e02e"
+  },
+  {
+    "name": "h24_frozen_blend.json",
+    "sha256": "4c2d1255e1a41ed93786bba7757900b7a63fbf824ab823bbaf6525d36316904a"
+  },
+  {
     "name": "h24_parameter_sensitivity.json",
     "sha256": "4bf5138a4e96538ed00c8fa403684ad10df7d982f2b4b32e5120f80961506a02"
+  },
+  {
+    "name": "h48_frozen_blend.json",
+    "sha256": "b288e5fab75c957d80f639d01b258026e33b5006d494a669360f21e68ed0361a"
   },
   {
     "name": "h48_parameter_sensitivity.json",
     "sha256": "c2bd0901c99c48c291cb2024dced729f5df4158ef96748a029057646c2136f2e"
   },
   {
+    "name": "h72_frozen_blend.json",
+    "sha256": "350b2683a169212057a63cf01994d0c823a65420eace52c6b8775f210e96bf02"
+  },
+  {
     "name": "h72_parameter_sensitivity.json",
     "sha256": "f2a0c2996d4453a3b744c99891d3bfa0378eff527a261bdb7356199719f0c412"
+  },
+  {
+    "name": "h96_frozen_blend.json",
+    "sha256": "16ff59240988f49e5f3d4b01aa5b7d6021dfd20e49287bb9723d2350368546b5"
   },
   {
     "name": "h96_parameter_sensitivity.json",
@@ -17,7 +37,7 @@
   },
   {
     "name": "run_asu_parameter_sensitivity.py",
-    "sha256": "681329ba01bf5243b02db38e49dfdd9ba7fc8fe64c4087f7c3a439bc797a2436"
+    "sha256": "0c4897f969e6683a3e73e7e8b3cc61f852ad06b6f5ec725e90d1c2af2b89dbc8"
   },
   {
     "name": "run_h24_calendar_enriched_validation.py",
@@ -103,4 +123,4 @@
     "name": "screen_multihorizon_issue_weather_robust_trainonly.py",
     "sha256": "322126ba7bad2cb2f8cd020099e703c1f57dbe4522f1dc477af5466bffecd1e0"
   }
-]\n
+]
