@@ -17,6 +17,8 @@ For an authorized local copy of the paper's ASU processed data, set `ASU_CSV` to
 - `run_h24_conservative_lead_validation.py` and `run_h48_h72_h96_conservative_lead_validation.py`: archived-temperature residual-head evaluations.
 - `run_paper_four_horizon_ablation_20261024.py`: four-horizon component ablations, including the repeated-last-day reference.
 - `run_matched_origin_ridge.py`: historical Ridge refit on the same every-fourth training origins as the neural baselines. Its verified output is `matched_origin_ridge_results.json`.
+- `run_same_weather_nlinear.py`: matched-input NLinear plus archived weather. It uses the manuscript model's complete weather-available training cohort and identical validation forecast origins. Epoch selection uses a purged, chronological training-only split. Run `--check-only` first, then run without that flag to fit the baseline. Aggregate and per-seed JSON results are provided under `same_weather_nlinear_validation/`. Per-origin prediction archives are withheld because they contain ASU target observations.
+- `run_asu_parameter_sensitivity.py`: one-factor ASU training-period sweep of loss, epsilon, L2 penalty, temperature thresholds, and fusion weight at all four horizons. Aggregate results are in `h24_parameter_sensitivity.json`, `h48_parameter_sensitivity.json`, `h72_parameter_sensitivity.json`, and `h96_parameter_sensitivity.json`. The four frozen-weight recipes required by the script are under `four_horizon_leadweather_blends_trainonly/`. With authorized ASU inputs set through `ASU_CSV` and `ASU_DATED_CSV`, run `python run_asu_parameter_sensitivity.py --check-only --horizons 24 48 72 96`, then choose horizons to fit. For a completed result file, `--cases loss_squared_loss` recalculates only that case and retains the other rows.
 - Other Python files are local dependencies of these entry points.
 
 ## Environment and checks
@@ -33,6 +35,10 @@ python run_matched_origin_ridge.py
 ```
 
 The matched-origin Ridge output reports mean ASU validation MAPE (%) of **6.494, 8.215, 9.503, and 10.396** for horizons 24, 48, 72, and 96 h. It uses 4,023, 4,005, 3,987, and 3,969 training origins, respectively; all four horizons use the unchanged validation origins. Ridge alpha is selected on a training-only chronological holdout.
+
+The three-seed NLinear with archived weather control reports mean ASU validation MAPE (%) of **5.702, 7.164, 8.218, and 8.901** at 24, 48, 72, and 96 h. The corresponding weekly residual-head values are **5.692, 7.663, 9.160, and 10.135**. Both use the same forecast-time information, weather-complete fitting origins, and validation origins at each horizon. These are results on the previously explored ASU validation interval, not an independent test.
+
+The one-factor sensitivity sweep uses fitting data and purged training-period A/B blocks, without selecting variants on the ASU validation interval. The reference configuration's three-load mean MAPE (%) on A/B is **5.620/6.018, 7.387/8.123, 8.498/9.389, and 8.986/10.196** at 24, 48, 72, and 96 h, respectively. The saved JSON files include all fifteen configurations and per-load MAE, RMSE, and MAPE. Fusion weights were selected on A and checked on B.
 
 ## Kitakyushu held-out evaluation
 

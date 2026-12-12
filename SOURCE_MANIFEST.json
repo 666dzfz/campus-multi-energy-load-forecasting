@@ -1,5 +1,25 @@
 [
   {
+    "name": "h24_parameter_sensitivity.json",
+    "sha256": "4bf5138a4e96538ed00c8fa403684ad10df7d982f2b4b32e5120f80961506a02"
+  },
+  {
+    "name": "h48_parameter_sensitivity.json",
+    "sha256": "c2bd0901c99c48c291cb2024dced729f5df4158ef96748a029057646c2136f2e"
+  },
+  {
+    "name": "h72_parameter_sensitivity.json",
+    "sha256": "f2a0c2996d4453a3b744c99891d3bfa0378eff527a261bdb7356199719f0c412"
+  },
+  {
+    "name": "h96_parameter_sensitivity.json",
+    "sha256": "baafde803c067d0e68424163eed2c3884eec106457c186123e8d25e50d8dd864"
+  },
+  {
+    "name": "run_asu_parameter_sensitivity.py",
+    "sha256": "681329ba01bf5243b02db38e49dfdd9ba7fc8fe64c4087f7c3a439bc797a2436"
+  },
+  {
     "name": "run_h24_calendar_enriched_validation.py",
     "sha256": "6e0bdd373f9b6a097d3acfbeb22bcfb85c01830dd772bb434689577847731b33"
   },
@@ -36,6 +56,10 @@
     "sha256": "2159e7fcffbe8c4b3611ef26a28386dd6b3f7b7f4605079d592c691a4f578a10"
   },
   {
+    "name": "run_matched_origin_ridge.py",
+    "sha256": "a91bbe625f3abeb1e676a4ae21bcd29a8b9c6048f689df9fac8f098d776e1c6c"
+  },
+  {
     "name": "run_mt_timemixer_h24_gap_safe.py",
     "sha256": "73c68b06a14fa4d5986a63691e5b456e0ae389ba37605594b766e122dc47a1fc"
   },
@@ -50,6 +74,10 @@
   {
     "name": "run_paper_popular_models_20261024.py",
     "sha256": "3ba748ca3ba23b5214c9ad6cccdd534a86782e5dd392ea064a7f14bbe46e02ef"
+  },
+  {
+    "name": "run_same_weather_nlinear.py",
+    "sha256": "889bdb0b8fd87a1154fc76056bf2e5c2931868d479397b32c1a6128fa6809fe2"
   },
   {
     "name": "screen_h24_archived_forecast_temperature.py",
@@ -74,9 +102,5 @@
   {
     "name": "screen_multihorizon_issue_weather_robust_trainonly.py",
     "sha256": "322126ba7bad2cb2f8cd020099e703c1f57dbe4522f1dc477af5466bffecd1e0"
-  },
-  {
-    "name": "run_matched_origin_ridge.py",
-    "sha256": "a91bbe625f3abeb1e676a4ae21bcd29a8b9c6048f689df9fac8f098d776e1c6c"
   }
-]
+]\n
