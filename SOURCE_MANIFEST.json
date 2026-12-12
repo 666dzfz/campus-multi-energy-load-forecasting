@@ -41,86 +41,86 @@
   },
   {
     "name": "run_h24_calendar_enriched_validation.py",
-    "sha256": "6e0bdd373f9b6a097d3acfbeb22bcfb85c01830dd772bb434689577847731b33"
+    "sha256": "a0766434393783df9dc9705da1c99360d3c57592c4b043139a7981a57149df9c"
   },
   {
     "name": "run_h24_conservative_lead_validation.py",
-    "sha256": "d3503fe78c4c55869ac07d5af03ded4e553dede770c66f9e64269a0efb0a6e16"
+    "sha256": "3c4f52866e47d6437e9401f7f4437b7866f8d8c6c98abd635c7b09b0c870225e"
   },
   {
     "name": "run_h24_ensemble_feedback_validation.py",
-    "sha256": "80c7bb7c124a7d7a28eaae865b53e04e38c49c64f5ec05521b76913908c7ba5a"
+    "sha256": "f05086861a0c67470e997b47c8e1d70f33b1d88f01c4e370bb8b9103066cde1d"
   },
   {
     "name": "run_h24_localnorm_expert_validation.py",
-    "sha256": "128920170e7267c059293a18c042f277deababa74cd90601caf1eb3bb34972ab"
+    "sha256": "d37a43151b08cf33732e828431d2243909dc062f6b532aa15f5351d7658d55d4"
   },
   {
     "name": "run_h24_multi_expert_selection_validation.py",
-    "sha256": "ad9b2ad7baca434a452996e9820d9ceaa6afb5740100c469a414b4c3680bf7a5"
+    "sha256": "59e5bf26acbc9bce1c5f4b9b9d1e2a18cc497b830e02d291ad694d04abf1886e"
   },
   {
     "name": "run_h24_multiday_ridge_validation.py",
-    "sha256": "989cb446fd0afaa208c8659fa336726eb285d2e91c5ae049d274c1defdd40277"
+    "sha256": "eb02fc860bd5cc6df585c8ceedffc3863b69a16bc10e6ecd01171b59daa9bf5d"
   },
   {
     "name": "run_h24_weather_aided_localnorm_validation.py",
-    "sha256": "e03e8d768b65cb7b578e015eafc5eae4550b057b0a56613ee50a00df8701b34b"
+    "sha256": "ef4c05a4990f56bbe96a1d49d2a5476e41d5312281872753f1057994cb90ba82"
   },
   {
     "name": "run_h24_weather_neural_fusion_validation.py",
-    "sha256": "737e89b82453c80c95ff49de742f68ec3f50d07d975269fcbd12aa4a5cc20830"
+    "sha256": "840bba1c5a0f164dd71bc7365d38aa88302e9656064cffaf05077e58ff0faa38"
   },
   {
     "name": "run_h48_h72_h96_conservative_lead_validation.py",
-    "sha256": "2159e7fcffbe8c4b3611ef26a28386dd6b3f7b7f4605079d592c691a4f578a10"
+    "sha256": "7ed4cfc3848a3cb2291186f282c7ba5fc4e36f4e1afa42cc819917771ea74cb9"
   },
   {
     "name": "run_matched_origin_ridge.py",
-    "sha256": "a91bbe625f3abeb1e676a4ae21bcd29a8b9c6048f689df9fac8f098d776e1c6c"
+    "sha256": "69c5ae13997a57659d5be1eea73a285084b3ba719f60629c907a34e9465808e2"
   },
   {
     "name": "run_mt_timemixer_h24_gap_safe.py",
-    "sha256": "73c68b06a14fa4d5986a63691e5b456e0ae389ba37605594b766e122dc47a1fc"
+    "sha256": "a82b17c7b33352ac73e99f13948dc0471621aa93e85494e2470aae40659d46b6"
   },
   {
     "name": "run_paper_four_horizon_ablation_20261024.py",
-    "sha256": "57603f3dcd97cc14de739066dfe3ae32ef21650bfe02a36f4ccae75d46a7d7fa"
+    "sha256": "915382c4e11bac931f7be6fbea1aa100e70acd9953910511000dc393e0742122"
   },
   {
     "name": "run_paper_multihorizon_batch.py",
-    "sha256": "8062faaa5b908670ab5f3f66abd5f9d086cfab1a6bb8129353604c57bf1c962a"
+    "sha256": "6de90a3b5b1b45d808c7196fec4d2a3a11295a01562351727321aa51b0156cac"
   },
   {
     "name": "run_paper_popular_models_20261024.py",
-    "sha256": "3ba748ca3ba23b5214c9ad6cccdd534a86782e5dd392ea064a7f14bbe46e02ef"
+    "sha256": "65a6f79984532be6663c3d183edcfebada08bb54b9763fa1ca5cf7c53930be28"
   },
   {
     "name": "run_same_weather_nlinear.py",
-    "sha256": "889bdb0b8fd87a1154fc76056bf2e5c2931868d479397b32c1a6128fa6809fe2"
+    "sha256": "ba96598b4767cb808ded50ef1c1735106fc6099fd8ddddb77685803570edf16f"
   },
   {
     "name": "screen_h24_archived_forecast_temperature.py",
-    "sha256": "30938565526c18fbc4ef05eb9498b39919a7bcd213a83af63d5f5f4beb460f60"
+    "sha256": "742141b01abebf4fa7ec90dc6127525a9e9bb2a8e5f54a389e7bfa82b3338b3c"
   },
   {
     "name": "screen_h24_cooling_forecast_temperature.py",
-    "sha256": "11290d524fa2204bc31627366de20e78905c7f80e740e4a9660b83d7926da5e0"
+    "sha256": "afb67559b456d0edd173e71a5413fb3a89ce013a4dfebc6c104e1a1261c837a1"
   },
   {
     "name": "screen_h24_local_scale_residual.py",
-    "sha256": "abf7e2708d6d5daf8d1f0e23db814057084ba987ed06c2c681b62c7a79bf779c"
+    "sha256": "9b71ef317500c8a0e706bb17cbd3d91975d7a2ad87127ed34d3a195d5e6efae2"
   },
   {
     "name": "screen_h24_solar_temperature_trainonly.py",
-    "sha256": "bbc6fdc33bc96096fc81d54123b481b3990cc952577cda86154b43515c5e7384"
+    "sha256": "46025a8b87c6978f7b887c5521f326b154fc9d7e2afc263325eba1c66e1acce6"
   },
   {
     "name": "screen_h96_leadtime_weather_robust_trainonly.py",
-    "sha256": "cf6e8c299e766cb2015d6b9460b0469ddce4ee3551fb073281650119719cc8f9"
+    "sha256": "26360638c5b743ec807aa8a9828f2748b0d941d639a9509a2327a1fbc85c3575"
   },
   {
     "name": "screen_multihorizon_issue_weather_robust_trainonly.py",
-    "sha256": "322126ba7bad2cb2f8cd020099e703c1f57dbe4522f1dc477af5466bffecd1e0"
+    "sha256": "08bb4b64c85db15cecf5dd16b192810c0b4deebb5ce787c79d78f053dac91d69"
   }
 ]
