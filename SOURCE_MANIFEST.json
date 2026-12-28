@@ -1,7 +1,227 @@
 [
   {
-    "name": "README.md",
-    "sha256": "7081e464a2249da49bc37b16337575553d1172864ab92452bcf84bb3fbc78f62"
+    "name": ".gitattributes",
+    "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+  },
+  {
+    "name": ".gitignore",
+    "sha256": "de7267d4fbbe46355cc3cceacc0983f71ee5288218e33a970bcd85f1f7c22671"
+  },
+  {
+    "name": "conservative_lead_multihorizon_validation/day5_cache/gfs_day5_2021-03-23_2021-05-01.json",
+    "sha256": "6e9ef15d4e0a84456ddc510c7272db2ec015118b3325b85fe7b9a7a3a186ffa9"
+  },
+  {
+    "name": "conservative_lead_multihorizon_validation/day5_cache/gfs_day5_2021-05-02_2021-06-10.json",
+    "sha256": "f170588b8a3f6484a733d6ff4a23bd6dbd849ae9624859a6f45b84799592a2e6"
+  },
+  {
+    "name": "conservative_lead_multihorizon_validation/day5_cache/gfs_day5_2021-06-11_2021-07-20.json",
+    "sha256": "ac0082e4b13073bdce08beb0607189fc87e566b8a1cce7142d96923572bb5de4"
+  },
+  {
+    "name": "conservative_lead_multihorizon_validation/day5_cache/gfs_day5_2021-07-21_2021-08-29.json",
+    "sha256": "57cbce00445f60f45f911c461028c2f4c249e72c740661374c4fc7f14f1dd0d6"
+  },
+  {
+    "name": "conservative_lead_multihorizon_validation/day5_cache/gfs_day5_2021-08-30_2021-10-08.json",
+    "sha256": "2645add0124881a891804a9660c7cadb70e150fb102b6587ca8e522be6a494fe"
+  },
+  {
+    "name": "conservative_lead_multihorizon_validation/day5_cache/gfs_day5_2021-10-09_2021-11-17.json",
+    "sha256": "5c9828756dc5a568debcad53831f3d4a020c806c085a3e4317678dac453c1c2b"
+  },
+  {
+    "name": "conservative_lead_multihorizon_validation/day5_cache/gfs_day5_2021-11-18_2021-12-27.json",
+    "sha256": "2af95580867edb3c8db2baa0d639e6d85cf8f3192c8c824cfc3452d6257bc60d"
+  },
+  {
+    "name": "conservative_lead_multihorizon_validation/day5_cache/gfs_day5_2021-12-28_2022-02-05.json",
+    "sha256": "2b501fb8ac2a6933033ac26292aef3873ce5775bdc6e53343a33a2aaf5ffc1bf"
+  },
+  {
+    "name": "conservative_lead_multihorizon_validation/day5_cache/gfs_day5_2022-02-06_2022-03-17.json",
+    "sha256": "e6c3b30101bc6cae40cf0fb6b88a3c70e5abf992982249a8580514c28495b3a9"
+  },
+  {
+    "name": "conservative_lead_multihorizon_validation/day5_cache/gfs_day5_2022-03-18_2022-04-26.json",
+    "sha256": "5cb6335fa20c59008d94c3a051f1e611c7226e0d0124d18343578355bffc75f2"
+  },
+  {
+    "name": "conservative_lead_multihorizon_validation/day5_cache/gfs_day5_2022-04-27_2022-06-05.json",
+    "sha256": "8e448601e8e16e96e3a3d5ed7ced3128552c8c5c84b8cafe387f4b392dbebf0a"
+  },
+  {
+    "name": "conservative_lead_multihorizon_validation/day5_cache/gfs_day5_2022-06-06_2022-07-15.json",
+    "sha256": "2adbf54779a6d3d7b8dd91eea4f64ce3d60df1e3c635ab8be31df3fda0600ebf"
+  },
+  {
+    "name": "conservative_lead_multihorizon_validation/day5_cache/gfs_day5_2022-07-16_2022-08-24.json",
+    "sha256": "5862a1bfd54bb7aa9978062f934ffc49b151e58a0a68f019136774a1f9e6a949"
+  },
+  {
+    "name": "conservative_lead_multihorizon_validation/day5_cache/gfs_day5_2022-08-25_2022-10-03.json",
+    "sha256": "43339efa2dd376c480fef8eddd816a085e12264f257e2537fcb0cce67ff0abcf"
+  },
+  {
+    "name": "conservative_lead_multihorizon_validation/day5_cache/gfs_day5_2022-10-04_2022-11-12.json",
+    "sha256": "85b06334fd3a1235150e2a0a8f76356d8d599e1efe68b1fe96fc6ddf440b8b1b"
+  },
+  {
+    "name": "conservative_lead_multihorizon_validation/day5_cache/gfs_day5_2022-11-13_2022-12-22.json",
+    "sha256": "e5ad480ee9ddc1b9098f183e7bdc5476da64f6a1d96ee3c032d386243a0274ee"
+  },
+  {
+    "name": "conservative_lead_multihorizon_validation/day5_cache/gfs_day5_2022-12-23_2023-01-31.json",
+    "sha256": "9c842a2ab7ffebcf184c8241832e21892f9aa15dee0eac3adb9610c0d6736c9a"
+  },
+  {
+    "name": "conservative_lead_multihorizon_validation/day5_cache/gfs_day5_2023-02-01_2023-03-12.json",
+    "sha256": "bc9da971dc196c4fb7bddafc0f28f055170a939a72d6916af239d7e8c8fa3750"
+  },
+  {
+    "name": "conservative_lead_multihorizon_validation/day5_cache/gfs_day5_2023-03-13_2023-04-21.json",
+    "sha256": "a4f994a715626d6a3110797dd666f259d8f46b3e2251f1187e5b97b7917ba9d3"
+  },
+  {
+    "name": "conservative_lead_multihorizon_validation/day5_cache/gfs_day5_2023-04-22_2023-05-31.json",
+    "sha256": "4dc2cac30fa8ae2ae8db2861b4ebac3453871c84efed1e1b42b4824553904afb"
+  },
+  {
+    "name": "conservative_lead_multihorizon_validation/day5_cache/gfs_day5_2023-06-01_2023-07-10.json",
+    "sha256": "f88732061e0c9657a8be3fb93eed5267a7613d3d91d773dafd0ebef2fee5bd95"
+  },
+  {
+    "name": "conservative_lead_multihorizon_validation/day5_cache/gfs_day5_2023-07-11_2023-08-19.json",
+    "sha256": "ef699921b9e1307597d7c474d07565ec32d025f37d9e9762fde8ed2884bd9daa"
+  },
+  {
+    "name": "conservative_lead_multihorizon_validation/day5_cache/gfs_day5_2023-08-20_2023-09-23.json",
+    "sha256": "2ce2ee832663be6a231cdecfe6f858781a46c08249dae16d9f0ef3ac46ea4f5f"
+  },
+  {
+    "name": "four_horizon_leadweather_blends_trainonly/h24_frozen_blend.json",
+    "sha256": "1a4e1b4bd8ca2c8b65ac822317911ec516e237d21921fa7490cc14da061d9c8d"
+  },
+  {
+    "name": "four_horizon_leadweather_blends_trainonly/h48_frozen_blend.json",
+    "sha256": "0df714b9a4ce1cf0497e21f332cd329d380bdcfd5dfa431a2dc0053ad82d0cc3"
+  },
+  {
+    "name": "four_horizon_leadweather_blends_trainonly/h72_frozen_blend.json",
+    "sha256": "b95b5df3d57a6f6c92a3aaeef70cb0bde13b2621db4eaf808ff5d5a084be7d1c"
+  },
+  {
+    "name": "four_horizon_leadweather_blends_trainonly/h96_frozen_blend.json",
+    "sha256": "39a21156d6f09fdb9d49dfba2542be4d6bac254cb70a914e0669436cf6b2f7d1"
+  },
+  {
+    "name": "h24_archived_forecast_temperature_screen/gfs_2021-03-23_2021-05-01.json",
+    "sha256": "a3201c96d8f03a93c2372dabca53ea46cfd47e5a167c246b541515fd976d21bb"
+  },
+  {
+    "name": "h24_archived_forecast_temperature_screen/gfs_2021-05-02_2021-06-10.json",
+    "sha256": "5153c8574e42fe1cc4349ee8741404cba968e1ba0b6b6bc5c74e0e72dc126c6c"
+  },
+  {
+    "name": "h24_archived_forecast_temperature_screen/gfs_2021-06-11_2021-07-20.json",
+    "sha256": "61bf54d1ba58af39d3e6e196616c4eef75b6fd8712132b9b8b685a2388c64135"
+  },
+  {
+    "name": "h24_archived_forecast_temperature_screen/gfs_2021-07-21_2021-08-29.json",
+    "sha256": "f718b52aac9a7f53e020e7973bdad1e123706c6a1fa14cf04501ee956d8d7511"
+  },
+  {
+    "name": "h24_archived_forecast_temperature_screen/gfs_2021-08-30_2021-10-08.json",
+    "sha256": "3282259c87df3ccfcdfd9394c1efdaecc7bf5858b5613793ee401a7acde18253"
+  },
+  {
+    "name": "h24_archived_forecast_temperature_screen/gfs_2021-10-09_2021-11-17.json",
+    "sha256": "a7526ac4637749623edc83c2e24c6d687e37f3e5dcb20291ac27726db897b12b"
+  },
+  {
+    "name": "h24_archived_forecast_temperature_screen/gfs_2021-11-18_2021-12-27.json",
+    "sha256": "8c64d6e6996c377515d6c6dc74f2aa1580ad818b313a55c274c981f0cf31483c"
+  },
+  {
+    "name": "h24_archived_forecast_temperature_screen/gfs_2021-12-28_2022-02-05.json",
+    "sha256": "ac9d1d1fc5443fad069f728bdca5f20c9fc108f4fdb7a6d873ec371d80c1919a"
+  },
+  {
+    "name": "h24_archived_forecast_temperature_screen/gfs_2022-02-06_2022-03-17.json",
+    "sha256": "838ab4965132fc199bfc3d015d316f90c2b766a1c880cbe1c573e2b59ea283a0"
+  },
+  {
+    "name": "h24_archived_forecast_temperature_screen/gfs_2022-03-18_2022-04-26.json",
+    "sha256": "a319cb0386be2e5cc3ac59d3c06a7363c2d9be4106e2c167cf55438d6caa2cd6"
+  },
+  {
+    "name": "h24_archived_forecast_temperature_screen/gfs_2022-04-27_2022-06-05.json",
+    "sha256": "3a49e30849dd36ae27dcd40799f7a3185f0a8ba9f6ae94f05c8e074c5e2e5f28"
+  },
+  {
+    "name": "h24_archived_forecast_temperature_screen/gfs_2022-06-06_2022-07-15.json",
+    "sha256": "54803b23c85925c79f5924ecfeaa384202cd817494f5d125ef5c1529a772a805"
+  },
+  {
+    "name": "h24_archived_forecast_temperature_screen/gfs_2022-07-16_2022-08-24.json",
+    "sha256": "f6b2d24e6d26293fcbe2ceea0095ae48584567871506df0423e4c2c750479a71"
+  },
+  {
+    "name": "h24_archived_forecast_temperature_screen/gfs_2022-08-25_2022-10-03.json",
+    "sha256": "13b270825165c80de41aa40698661d5435ae826d4d1234b29308930b54e28c35"
+  },
+  {
+    "name": "h24_archived_forecast_temperature_screen/gfs_2022-10-04_2022-11-12.json",
+    "sha256": "4ec3b1edb7bd665e2f80d0795468b1b3c76a4042ea2f94b1b4f741768091676c"
+  },
+  {
+    "name": "h24_archived_forecast_temperature_screen/gfs_2022-11-13_2022-12-22.json",
+    "sha256": "ce6df9ca4d4e63d80f1f182ec1e7a35fd588d1395af1df5a3f6ef7ade3c56c4c"
+  },
+  {
+    "name": "h24_archived_forecast_temperature_screen/gfs_2022-12-23_2023-01-26.json",
+    "sha256": "e8cc1d28450054f16ca2eae349969784edc831db3638b863f3eabeac763dc6d4"
+  },
+  {
+    "name": "h24_archived_forecast_temperature_screen/gfs_2023-01-26_2023-03-06.json",
+    "sha256": "73ff5433c2c18036327583526633fdb0cc982ece128646b4ed55a98099da6b46"
+  },
+  {
+    "name": "h24_archived_forecast_temperature_screen/gfs_2023-03-07_2023-04-15.json",
+    "sha256": "13352aa060f173da6338532e0abc787e1e2136924442b51ea36363798ed6335c"
+  },
+  {
+    "name": "h24_archived_forecast_temperature_screen/gfs_2023-04-16_2023-05-25.json",
+    "sha256": "446257f344c6b2fb4f95797de27a69d3ddc706cbb43e8c0b90fe15bf805e4943"
+  },
+  {
+    "name": "h24_archived_forecast_temperature_screen/gfs_2023-05-26_2023-07-04.json",
+    "sha256": "9dfd2047551f00fe39db9f070a24bea2a57537e32a36b1ead6ef74de420b26d8"
+  },
+  {
+    "name": "h24_archived_forecast_temperature_screen/gfs_2023-07-05_2023-08-13.json",
+    "sha256": "081c9d0be9cfd266809d0270ac7e18bf2ab17d18ab1c6798ce768cd6465ad1c8"
+  },
+  {
+    "name": "h24_archived_forecast_temperature_screen/gfs_2023-08-14_2023-09-22.json",
+    "sha256": "ed0ec526a25d3fabd003a730a2c5c5bc509ce8512e7f868c7e1f9763c08e6b28"
+  },
+  {
+    "name": "h24_archived_forecast_temperature_screen/gfs_2023-09-23_2023-09-23.json",
+    "sha256": "04fa56bd217eacd013aa1e112c7c225b844c3ebbc356b661cbea6f796d9cd84b"
+  },
+  {
+    "name": "h24_archived_forecast_temperature_screen/gfs_2023-09-23_2023-11-01.json",
+    "sha256": "4605a76340ca9ce7f40acbd6d9e0aa66ce694c16ede160137ff50baf1ffb9820"
+  },
+  {
+    "name": "h24_archived_forecast_temperature_screen/gfs_2023-11-02_2023-12-11.json",
+    "sha256": "0a5b3bd280328f3179c5982fce58499f34d3047242022639433a234d49284e96"
+  },
+  {
+    "name": "h24_archived_forecast_temperature_screen/gfs_2023-12-12_2023-12-31.json",
+    "sha256": "7368dae1c5aefd7b8d7285d5e2056ff42585174c0e30f4d1b6841f0117f22a6d"
   },
   {
     "name": "h24_frozen_blend.json",
@@ -32,16 +252,180 @@
     "sha256": "16ff59240988f49e5f3d4b01aa5b7d6021dfd20e49287bb9723d2350368546b5"
   },
   {
+    "name": "h96_leadtime_weather_robust_trainonly/gfs_leads_2021-03-23_2021-05-01.json",
+    "sha256": "2279644a6957e5fb7e2aba52ebb9e5e3e248c5ef32eb10bb5c29bccd56639da1"
+  },
+  {
+    "name": "h96_leadtime_weather_robust_trainonly/gfs_leads_2021-05-02_2021-06-10.json",
+    "sha256": "3c8434ac726b1856831b524fbc08a9769f72ad2d754788789c20ba95db66803e"
+  },
+  {
+    "name": "h96_leadtime_weather_robust_trainonly/gfs_leads_2021-06-11_2021-07-20.json",
+    "sha256": "c8f01f795a08177a326a6c0ed502b2c08cdb3e6d3e825a92b4336ff47b6e771f"
+  },
+  {
+    "name": "h96_leadtime_weather_robust_trainonly/gfs_leads_2021-07-21_2021-08-29.json",
+    "sha256": "e462929bd654762e2f6054a5d76c71cadad1f16c7c3da248fd0b034c080faba5"
+  },
+  {
+    "name": "h96_leadtime_weather_robust_trainonly/gfs_leads_2021-08-30_2021-10-08.json",
+    "sha256": "afc36ff35c693a03e3faa838cb240430761dbb04f74fa2175c7407d4a29aff69"
+  },
+  {
+    "name": "h96_leadtime_weather_robust_trainonly/gfs_leads_2021-10-09_2021-11-17.json",
+    "sha256": "7bf75ad0660149be5a9b7e8b9ecdfa3bfd857714d6de48a776e2fe8c4f57156b"
+  },
+  {
+    "name": "h96_leadtime_weather_robust_trainonly/gfs_leads_2021-11-18_2021-12-27.json",
+    "sha256": "31808169cd400b5a659257be3189f5945e77af90e0aa33d4f6e9cf39f8b45b6c"
+  },
+  {
+    "name": "h96_leadtime_weather_robust_trainonly/gfs_leads_2021-12-28_2022-02-05.json",
+    "sha256": "be0118f59979311a3ebc978f80fbfe5c194c53777ac06954851bd6577579a24d"
+  },
+  {
+    "name": "h96_leadtime_weather_robust_trainonly/gfs_leads_2022-02-06_2022-03-17.json",
+    "sha256": "644f091f4c9d0781c776f8b53dd3a5836eeacfe09840c86e827223d9409d1908"
+  },
+  {
+    "name": "h96_leadtime_weather_robust_trainonly/gfs_leads_2022-03-18_2022-04-26.json",
+    "sha256": "03887f222a516f817396cd5434dac9fb165a2a53a362d7326b7e8600a1088e60"
+  },
+  {
+    "name": "h96_leadtime_weather_robust_trainonly/gfs_leads_2022-04-27_2022-06-05.json",
+    "sha256": "957d12976529dcd0fd86310cb91485f613934e697aae97a63f9466af03002b5c"
+  },
+  {
+    "name": "h96_leadtime_weather_robust_trainonly/gfs_leads_2022-06-06_2022-07-15.json",
+    "sha256": "99b9f66738f2b9c9c37af95b812e8652ced5614bab6e019c292f91e7ff3df52b"
+  },
+  {
+    "name": "h96_leadtime_weather_robust_trainonly/gfs_leads_2022-07-16_2022-08-24.json",
+    "sha256": "e93ca32ea6d9deb1b16aab2edfc94078798d5d3b4de424fa37397c540efe1478"
+  },
+  {
+    "name": "h96_leadtime_weather_robust_trainonly/gfs_leads_2022-08-25_2022-10-03.json",
+    "sha256": "48d459edd71772cff5c7076e5381887b004859d2b7a37b85229f2732eca812e8"
+  },
+  {
+    "name": "h96_leadtime_weather_robust_trainonly/gfs_leads_2022-10-04_2022-11-12.json",
+    "sha256": "6eebedabed2f1dffb4d175e0062b2cb3afe4ce9fdba192578cc6686a2690750e"
+  },
+  {
+    "name": "h96_leadtime_weather_robust_trainonly/gfs_leads_2022-11-13_2022-12-22.json",
+    "sha256": "646299db865c3a0ae535f78340de541e948fd1c29ff391ca86ba7f1d9e51edc3"
+  },
+  {
+    "name": "h96_leadtime_weather_robust_trainonly/gfs_leads_2022-12-23_2023-01-26.json",
+    "sha256": "fddfa0625b77019ae197c3875febea46fc40cd156eec32236d13b0c41eb3f419"
+  },
+  {
+    "name": "h96_leadtime_weather_robust_trainonly/gfs_leads_2022-12-23_2023-01-31.json",
+    "sha256": "174c361740037e63e5945ae6e8b855f1513875103fc36841ac32b8b1e3b4e1ff"
+  },
+  {
+    "name": "h96_leadtime_weather_robust_trainonly/gfs_leads_2023-02-01_2023-03-12.json",
+    "sha256": "e91cfad2914a3ef7d45aec11a1f117edce5e0c2831506ddabe819e3a27827e4e"
+  },
+  {
+    "name": "h96_leadtime_weather_robust_trainonly/gfs_leads_2023-03-13_2023-04-21.json",
+    "sha256": "7ecc1d9372b6f6b6957ebd02efd7e675bbacfb858e5b92fc9539d89da57ab070"
+  },
+  {
+    "name": "h96_leadtime_weather_robust_trainonly/gfs_leads_2023-04-22_2023-05-31.json",
+    "sha256": "de31efaae8f55b3dec22d365d1d68941c9891242e1efe000eee15529e2489d67"
+  },
+  {
+    "name": "h96_leadtime_weather_robust_trainonly/gfs_leads_2023-06-01_2023-07-10.json",
+    "sha256": "006053c4ef05cb10d45e407de7d9e483d1304d70fc9b8d5332a10878303624f1"
+  },
+  {
+    "name": "h96_leadtime_weather_robust_trainonly/gfs_leads_2023-07-11_2023-08-19.json",
+    "sha256": "f3797d721b441c42ffb1a046f2f28d236051152af20dcc15719c9be1a31fd3e9"
+  },
+  {
+    "name": "h96_leadtime_weather_robust_trainonly/gfs_leads_2023-08-20_2023-09-23.json",
+    "sha256": "b174adb2013c1c538aa566d8e7122fed88b51e612787b41f114bc6da45d8e16b"
+  },
+  {
     "name": "h96_parameter_sensitivity.json",
     "sha256": "baafde803c067d0e68424163eed2c3884eec106457c186123e8d25e50d8dd864"
   },
   {
+    "name": "kitakyushu_reproduction_bundle.zip",
+    "sha256": "0ffb40c092a2488c82be0ff889689a82c9ba6eb3de85fbdba7ad38edff8fb252"
+  },
+  {
+    "name": "layers/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "name": "layers/Autoformer_EncDec.py",
+    "sha256": "48745b4bb647355e9845792a855df9c59fd7df7fcc664c765351fec390c4073e"
+  },
+  {
+    "name": "layers/Conv_Blocks.py",
+    "sha256": "16d9f2d9e4fa094dc357901e32beecda9839709bcca02625e6447186933ce4e1"
+  },
+  {
+    "name": "layers/Embed.py",
+    "sha256": "17e7c3577324c41a0da427a199c955b782fde905aabb1f7cbc3c4e15ebd4ae35"
+  },
+  {
+    "name": "layers/SelfAttention_Family.py",
+    "sha256": "a3e7181446f5e741551c9503299bb71e9fe05505744c2aebaaf290e0edac6e81"
+  },
+  {
+    "name": "layers/StandardNorm.py",
+    "sha256": "0980c1caa58c3987fec19943adcc5d1a53c0861c2ac7e5d1c06e290d5f666498"
+  },
+  {
+    "name": "layers/Transformer_EncDec.py",
+    "sha256": "7b26f4459735c341f161011f6bc24b9deb8ecc3bcf61e4f15431998272a44fb4"
+  },
+  {
+    "name": "matched_origin_ridge_results.json",
+    "sha256": "43e59e3329c190517bed204c717497e5c4634384c84c4e3a7ba608b9c0271f23"
+  },
+  {
+    "name": "notices/FITS.txt",
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  {
+    "name": "notices/LICENSE",
+    "sha256": "7d6e241d8ec968616ec8ef1bb2cebdc9b741c34fac55419b3b3fe4c00d7fe676"
+  },
+  {
+    "name": "notices/LICENSE.md",
+    "sha256": "21329f387dc3557e6df09c5c26825bf6915962feab77415636e3c1f249802c21"
+  },
+  {
+    "name": "notices/Time-Series-Library.txt",
+    "sha256": "8a6caa178ea3f33ebff5d7bb5558628cf5b423305dc30d3630f86564c7db94a2"
+  },
+  {
+    "name": "README.md",
+    "sha256": "09014ab533746bf3c279f837f3be029e9d33db0ad0dfe5ee298aa9f3f5f48882"
+  },
+  {
+    "name": "requirements.txt",
+    "sha256": "3d16ff889e07ff227ac53314dd89fc00e02a9336284140a8d31c3f8f3d03a927"
+  },
+  {
     "name": "run_asu_parameter_sensitivity.py",
-    "sha256": "0c4897f969e6683a3e73e7e8b3cc61f852ad06b6f5ec725e90d1c2af2b89dbc8"
+    "sha256": "29a43761dc64d52df1af1a96ab1c35a6e3bde87f0343f8ade8a92a97b1128cc1"
+  },
+  {
+    "name": "run_asu_pipeline.py",
+    "sha256": "acb7048a6669494bcef990632964b02de427b062c3542843bad8ad42ad28ff6a"
   },
   {
     "name": "run_fair_neural_baseline_tuning.py",
-    "sha256": "977848b53bfaa7fa5be5057678fce52d582726ae5d1e631756d1befdd07c5eb6"
+    "sha256": "cecb52f6cafb301298b1da8b6fd50fefbbfe2ba727a1e0241f220adb4090fcc4"
+  },
+  {
+    "name": "run_four_horizon_leadweather_robust_frozen_validation.py",
+    "sha256": "3b55c4bef39c9e41cabae5d07b4dc19a78325ba1745d0fe19242b4383816f47e"
   },
   {
     "name": "run_h24_calendar_enriched_validation.py",
@@ -50,6 +434,10 @@
   {
     "name": "run_h24_conservative_lead_validation.py",
     "sha256": "3c4f52866e47d6437e9401f7f4437b7866f8d8c6c98abd635c7b09b0c870225e"
+  },
+  {
+    "name": "run_h24_cooling_forecast_temperature_validation.py",
+    "sha256": "8a30d592a32a142ccab361729d691efd483ac7ec0d6e4a6ebb31f6512512b515"
   },
   {
     "name": "run_h24_ensemble_feedback_validation.py",
@@ -104,6 +492,10 @@
     "sha256": "ba96598b4767cb808ded50ef1c1735106fc6099fd8ddddb77685803570edf16f"
   },
   {
+    "name": "same_weather_nlinear_validation.zip",
+    "sha256": "c31066eeffd09c5f713af35b407a701c9b994f71885b0316e9bfb938defbef67"
+  },
+  {
     "name": "screen_h24_archived_forecast_temperature.py",
     "sha256": "742141b01abebf4fa7ec90dc6127525a9e9bb2a8e5f54a389e7bfa82b3338b3c"
   },
@@ -126,5 +518,53 @@
   {
     "name": "screen_multihorizon_issue_weather_robust_trainonly.py",
     "sha256": "08bb4b64c85db15cecf5dd16b192810c0b4deebb5ce787c79d78f053dac91d69"
+  },
+  {
+    "name": "test_model/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "name": "test_model/DLinear.py",
+    "sha256": "e03acaf97e70c85ea6bda6776b3a62550f84470afa7bc53dffccb6121626e7eb"
+  },
+  {
+    "name": "test_model/FITS_copy.py",
+    "sha256": "65e022ef4cf616c8ad108b8b5f2eb01f72ac40463326abeaeff184e3152ff9c7"
+  },
+  {
+    "name": "test_model/iTransformer.py",
+    "sha256": "0670509ecc055534b355f362bc822b6cf4eff4550529019ebbb08fbc237c6df9"
+  },
+  {
+    "name": "test_model/PatchTST.py",
+    "sha256": "222a4ceb8f598418426b3a0c155f523c00d35259f77e46f730bb5b8a213b95f6"
+  },
+  {
+    "name": "test_model/SegRNN.py",
+    "sha256": "764d4ad950ee65162c70746248754942cfb4ba661162d515caab0a4eedd12252"
+  },
+  {
+    "name": "test_model/TimeMixer.py",
+    "sha256": "6220c41fa866d7e26c0b3cde7ebfffa499eddb70dda57fcb9ce9a071a475f93a"
+  },
+  {
+    "name": "test_model/TimeMixer_MTL.py",
+    "sha256": "0ba43eeb1749efde35f9d5d549f4b579c6b826a53eb2af2f29aa980d51d417f2"
+  },
+  {
+    "name": "test_model/TimesNet.py",
+    "sha256": "6864c0cc231253a7675e3cb9f8caddc541e170c8e8ecc0886bc320814f92304c"
+  },
+  {
+    "name": "utils/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "name": "utils/masking.py",
+    "sha256": "02f453e52cfaec65e34132923add80e7132f188706680fa86d7bd884976e09ef"
+  },
+  {
+    "name": "verify_asu.py",
+    "sha256": "59a7b0ea7d911218af1cdd640d939e51dec1763e61cd2d903d29972d1eae5641"
   }
 ]

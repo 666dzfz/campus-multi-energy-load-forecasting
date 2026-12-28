@@ -9,3 +9,8 @@ four_horizon_leadweather_robust_frozen_validation/
 *.pt
 *.pth
 .env
+
+!conservative_lead_multihorizon_validation/
+conservative_lead_multihorizon_validation/*
+!conservative_lead_multihorizon_validation/day5_cache/
+*.csv

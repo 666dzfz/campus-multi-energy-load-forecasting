@@ -32,27 +32,39 @@ Download the [energy-station workbooks from Figshare, version 2](https://doi.org
 
 ## Run the ASU experiments
 
-The analysis used Python 3.7.1 and the package versions in [requirements.txt](requirements.txt). For neural comparisons, add the external `test_model` and `layers` packages to the Python import path.
+The experiments used Python 3.7.1 and the versions in [requirements.txt](requirements.txt). The repository includes [model definitions](test_model), [network layers](layers), [masking utilities](utils), the four fixed blend settings and 74 archived Open-Meteo GFS responses. Run this offline check from the repository root to verify the files and exercise nine models on synthetic input at each horizon.
 
-Supply the 2021–2023 processed hourly series and its timestamped companion file locally. The weather-assisted scripts use archived GFS temperature fields from [Open-Meteo Previous Runs](https://open-meteo.com/en/docs/previous-runs-api). Prepare the local forecast cache before running the weather comparisons.
-
-Set the input paths in PowerShell and check the forecast windows.
-
-```powershell
-$env:ASU_CSV = 'C:\path\to\asu_processed.csv'
-$env:ASU_DATED_CSV = 'C:\path\to\asu_dated.csv'
-python run_paper_multihorizon_batch.py --check-only
+```sh
+python verify_asu.py
 ```
 
-Run the matched-window Ridge comparison and check the weather and sensitivity inputs.
+### Study inputs and reproduction
 
-```powershell
+The ASU analysis starts from two project files. Place the processed series at `data/asu_processed.csv` and its dated companion at `data/asu_dated.csv`, or set `ASU_CSV` and `ASU_DATED_CSV` to the corresponding paths. The checksums below identify the exact inputs. The public checkout requires these two files for ASU accuracy calculations.
+
+The [pipeline](run_asu_pipeline.py) verifies the inputs, fits the historical controls, regenerates the intermediate Ridge and fusion predictions, and fits the weekly model for 24, 48, 72 and 96 h. It then checks the ablation and NLinear cohorts. The pipeline sets MKL, OpenMP and OpenBLAS to one thread to reproduce the Ridge fits. Run from a fresh checkout to avoid reusing prior results.
+
+```sh
+python verify_asu.py --inputs
+python run_asu_pipeline.py
+```
+
+For the seven 24 h historical baselines in Table 6, verify the training and validation splits with the following command. Remove `--check-only` to train.
+
+```sh
+python run_fair_neural_baseline_tuning.py --datasets main --horizons 24 --models dlinear nlinear segrnn itransformer patchtst gru timemixer --check-only
+```
+
+Run the following experiments separately after the pipeline.
+
+```sh
 python run_matched_origin_ridge.py
-python run_same_weather_nlinear.py --check-only
-python run_asu_parameter_sensitivity.py --check-only --horizons 24 48 72 96
+python run_paper_four_horizon_ablation_20261024.py --run
+python run_same_weather_nlinear.py
+python run_asu_parameter_sensitivity.py --horizons 24 48 72 96
 ```
 
-Remove `--check-only` to fit the corresponding models. The [24 h](run_h24_conservative_lead_validation.py) and [48–96 h](run_h48_h72_h96_conservative_lead_validation.py) scripts evaluate the weekly model with archived temperature forecasts.
+The [Open-Meteo Previous Runs](https://open-meteo.com/en/docs/previous-runs-api) responses are stored in [day 1](h24_archived_forecast_temperature_screen), [days 2–4](h96_leadtime_weather_robust_trainonly) and [day 5](conservative_lead_multihorizon_validation/day5_cache). Day 1 supports the intermediate comparison. The main analysis uses days 2–5.
 
 <details>
 <summary>ASU input checksums (SHA-256)</summary>
@@ -65,3 +77,7 @@ Remove `--check-only` to fit the corresponding models. The [24 h](run_h24_conser
 </details>
 
 Weather data by [Open-Meteo](https://open-meteo.com/), shared under [CC BY 4.0](https://open-meteo.com/en/license).
+
+## Model sources
+
+The local forecast modules adapt [Time-Series-Library](https://github.com/thuml/Time-Series-Library) and [FITS](https://github.com/VEWOXIC/FITS). The TimeMixer variant includes optional FITS postprocessing and a multi-task implementation. The [notices](notices) directory contains the upstream licenses and the notices supplied with the project.

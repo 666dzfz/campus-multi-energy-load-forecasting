@@ -3,8 +3,8 @@
 
 Run with the project's oldcode environment. The ASU and Kitakyushu later
 periods have been inspected in this project, so their scores are exploratory.
-The script uses every eligible training origin for its final fits, and applies
-the same search grid to GRU, TimeMixer, and MT-TimeMixer. Hyperparameters and
+The script uses every eligible training origin for its final fits and applies
+the same search grid to the selected historical-input baselines. Hyperparameters and
 epoch count are selected on a purged chronological slice of training only.
 """
 from __future__ import print_function
@@ -26,6 +26,17 @@ import run_paper_multihorizon_batch as batch
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "fair_neural_baseline_tuning"
 VERSION = "training-only-neural-grid-v1"
+CORE_MODELS = ("gru", "timemixer", "mt_timemixer")
+ASU_MODELS = CORE_MODELS + (
+    "dlinear", "nlinear", "patchtst", "itransformer", "segrnn", "timesnet",
+)
+
+
+def make_model(name, horizon):
+    if name in CORE_MODELS:
+        return batch.make_neural(name, horizon)
+    from run_paper_popular_models_20261024 import make_model as make_popular_model
+    return make_popular_model(name, horizon)
 
 
 def write_json(path, value):
@@ -48,6 +59,34 @@ def make_loader(window, seed, batch_size):
                                     torch.from_numpy(window["truth"]),
                                     torch.from_numpy(window["weekly"])),
                       batch_size=batch_size, shuffle=True, generator=generator)
+
+
+def load_epoch_checkpoint(path, signature, model, optimizer, loader):
+    if not path.is_file():
+        return {}
+    state = torch.load(str(path), map_location="cpu")
+    if state["signature"] != signature:
+        raise ValueError("Incompatible epoch checkpoint: " + str(path))
+    model.load_state_dict(state["model"])
+    optimizer.load_state_dict(state["optimizer"])
+    torch.set_rng_state(state["torch_rng"])
+    loader.generator.set_state(state["loader_rng"])
+    np.random.set_state(state["numpy_rng"])
+    random.setstate(state["python_rng"])
+    progress = state["progress"]
+    print("  {} resumed after epoch {}".format(path.stem, progress["epoch"]), flush=True)
+    return progress
+
+
+def save_epoch_checkpoint(path, signature, model, optimizer, loader, progress):
+    temporary = path.with_suffix(".pt.tmp")
+    torch.save({
+        "signature": signature, "progress": progress, "model": model.state_dict(),
+        "optimizer": optimizer.state_dict(), "torch_rng": torch.get_rng_state(),
+        "loader_rng": loader.generator.get_state(), "numpy_rng": np.random.get_state(),
+        "python_rng": random.getstate(),
+    }, str(temporary))
+    os.replace(str(temporary), str(path))
 
 
 def train_epoch(model, loader, optimizer, name):
@@ -99,18 +138,23 @@ def matched_training_origins(data, horizon):
     return matched
 
 
-def select_candidate(data, horizon, name, train_origins, config, args):
+def select_candidate(data, horizon, name, train_origins, config, args, checkpoint, protocol):
     inner_fit, inner_check, purge = train_only_split(train_origins, horizon)
     fit = batch.windows(data, inner_fit, horizon, need_sequence=True)
     check = batch.windows(data, inner_check, horizon, need_sequence=True)
     seed_everything(args.selection_seed)
-    model = batch.make_neural(name, horizon)
+    model = make_model(name, horizon)
     optimizer = torch.optim.Adam(model.parameters(), lr=config["lr"],
                                  weight_decay=config["weight_decay"])
     loader = make_loader(fit, args.selection_seed, args.batch_size)
-    best_score, best_epoch, stale = float("inf"), 0, 0
-    trace = []
-    for epoch in range(1, args.max_epochs + 1):
+    signature = {"protocol": protocol, "config": config}
+    state = load_epoch_checkpoint(checkpoint, signature, model, optimizer, loader)
+    best_score = state.get("best_score", float("inf"))
+    best_epoch, stale = state.get("best_epoch", 0), state.get("stale", 0)
+    trace = state.get("trace", [])
+    for epoch in range(state.get("epoch", 0) + 1, args.max_epochs + 1):
+        if stale >= args.patience:
+            break
         train_epoch(model, loader, optimizer, name)
         estimate = batch.neural_predict(model, check["sequence"],
                                         check["weekly"], name)
@@ -120,6 +164,10 @@ def select_candidate(data, horizon, name, train_origins, config, args):
             best_score, best_epoch, stale = score, epoch, 0
         else:
             stale += 1
+        save_epoch_checkpoint(checkpoint, signature, model, optimizer, loader, {
+            "epoch": epoch, "best_score": best_score, "best_epoch": best_epoch,
+            "stale": stale, "trace": trace,
+        })
         if epoch <= 2 or epoch % 5 == 0 or stale >= args.patience:
             print("  {} H{} lr={} wd={} epoch={} inner_MAE={:.6f} best={}".format(
                 name, horizon, config["lr"], config["weight_decay"],
@@ -132,15 +180,21 @@ def select_candidate(data, horizon, name, train_origins, config, args):
             "trace": trace}
 
 
-def fit_full(data, horizon, name, origins, config, epoch_count, seed, args):
+def fit_full(data, horizon, name, origins, config, epoch_count, seed, args, checkpoint, protocol):
     training = batch.windows(data, origins, horizon, need_sequence=True)
     seed_everything(seed)
-    model = batch.make_neural(name, horizon)
+    model = make_model(name, horizon)
     optimizer = torch.optim.Adam(model.parameters(), lr=config["lr"],
                                  weight_decay=config["weight_decay"])
     loader = make_loader(training, seed, args.batch_size)
-    for epoch in range(epoch_count):
+    signature = {"protocol": protocol, "config": config, "seed": seed, "epochs": epoch_count}
+    state = load_epoch_checkpoint(checkpoint, signature, model, optimizer, loader)
+    for epoch in range(state.get("epoch", 0) + 1, epoch_count + 1):
         train_epoch(model, loader, optimizer, name)
+        save_epoch_checkpoint(checkpoint, signature, model, optimizer, loader, {"epoch": epoch})
+        if epoch == 1 or epoch % 5 == 0 or epoch == epoch_count:
+            print("  {} H{} refit seed={} epoch={}/{}".format(
+                name, horizon, seed, epoch, epoch_count), flush=True)
     return model
 
 
@@ -154,7 +208,7 @@ def run_case(data, horizon, name, args):
         len(inner_check), purge, len(val_origins), len(test_origins)), flush=True)
     if args.check_only:
         sample = batch.windows(data, train_origins[:2], horizon, need_sequence=True)
-        model = batch.make_neural(name, horizon)
+        model = make_model(name, horizon)
         prediction = batch.neural_predict(model, sample["sequence"],
                                           sample["weekly"], name)
         if prediction.shape != sample["truth"].shape:
@@ -190,10 +244,12 @@ def run_case(data, horizon, name, args):
                     result = cached["result"]
                     print("  candidate lr={} wd={} resumed".format(lr, decay), flush=True)
                 else:
+                    checkpoint = candidate_path.with_suffix(".pt")
                     result = select_candidate(data, horizon, name,
-                                              train_origins, config, args)
+                                              train_origins, config, args, checkpoint, protocol)
                     write_json(candidate_path, {"protocol": protocol,
                                                 "result": result})
+                    checkpoint.unlink()
                 candidates.append(result)
         winner = min(candidates, key=lambda x: x["selection_scaled_MAE"])
         selected = {"protocol": protocol, "candidates": candidates,
@@ -215,8 +271,9 @@ def run_case(data, horizon, name, args):
                 raise ValueError("Incompatible cached seed: " + str(result_path))
             print("  seed {} resumed".format(seed), flush=True)
             continue
+        checkpoint = result_path.with_suffix(".pt")
         model = fit_full(data, horizon, name, train_origins, winner["config"],
-                         winner["selected_epoch"], seed, args)
+                         winner["selected_epoch"], seed, args, checkpoint, protocol)
         val_prediction = batch.neural_predict(model, val["sequence"],
                                                val["weekly"], name)
         later_prediction = batch.neural_predict(model, later["sequence"],
@@ -229,6 +286,7 @@ def run_case(data, horizon, name, args):
                   "later_exploratory": batch.scores(data, later["truth"], later_prediction),
                   "later_period_status": "Previously inspected; not a fresh independent test"}
         write_json(result_path, report)
+        checkpoint.unlink()
         print("  seed {} validation mean MAPE {:.3f}%".format(
             seed, np.mean(report["validation"]["MAPE_percent"])), flush=True)
 
@@ -239,8 +297,8 @@ def main():
                         default=["main", "second"])
     parser.add_argument("--horizons", nargs="+", type=int, choices=batch.HORIZONS,
                         default=list(batch.HORIZONS))
-    parser.add_argument("--models", nargs="+", choices=("gru", "timemixer", "mt_timemixer"),
-                        default=["gru", "timemixer", "mt_timemixer"])
+    parser.add_argument("--models", nargs="+", choices=ASU_MODELS,
+                        default=list(CORE_MODELS))
     parser.add_argument("--learning-rates", nargs="+", type=float,
                         default=[0.0001, 0.0002])
     parser.add_argument("--weight-decays", nargs="+", type=float,
