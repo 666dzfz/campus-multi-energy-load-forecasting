@@ -40,7 +40,9 @@ python verify_asu.py
 
 ### Study inputs and reproduction
 
-The ASU analysis starts from two project files. Place the processed series at `data/asu_processed.csv` and its dated companion at `data/asu_dated.csv`, or set `ASU_CSV` and `ASU_DATED_CSV` to the corresponding paths. The checksums below identify the exact inputs. The public checkout requires these two files for ASU accuracy calculations.
+The repository includes the two ASU Tempe project files used in the experiments. The [processed series](data/asu_processed.csv) contains 23,807 rows. The [dated companion](data/asu_dated.csv) contains 23,810 rows. We align the first 23,807 rows by position and check their electricity values. The three remaining rows (two later timestamps and one undated row) are outside the analysis. Both files retain their original project checksums.
+
+These are processed 2021–2023 project inputs. The project archive does not document the original meter download or cleaning history. The scripts use the included files by default. The environment variables `ASU_CSV` and `ASU_DATED_CSV` override the paths.
 
 The [pipeline](run_asu_pipeline.py) verifies the inputs, fits the historical controls, regenerates the intermediate Ridge and fusion predictions, and fits the weekly model for 24, 48, 72 and 96 h. It then checks the ablation and NLinear cohorts. The pipeline sets MKL, OpenMP and OpenBLAS to one thread to reproduce the Ridge fits. Run from a fresh checkout to avoid reusing prior results.
 

@@ -405,7 +405,7 @@
   },
   {
     "name": "README.md",
-    "sha256": "09014ab533746bf3c279f837f3be029e9d33db0ad0dfe5ee298aa9f3f5f48882"
+    "sha256": "c172f13b8179c88bb4519cfdb80cf0663f0c6b5c3c3cc270964bd8137e0dfe90"
   },
   {
     "name": "requirements.txt",
@@ -566,5 +566,13 @@
   {
     "name": "verify_asu.py",
     "sha256": "59a7b0ea7d911218af1cdd640d939e51dec1763e61cd2d903d29972d1eae5641"
+  },
+  {
+    "name": "data/asu_dated.csv",
+    "sha256": "c8062476ec089ec9e641b57ee7d247f12182fcc8d1ca654c17909708c0c1d3a6"
+  },
+  {
+    "name": "data/asu_processed.csv",
+    "sha256": "d00f3e0d14dcc13ba6e1a1e57f1157bbeee77afe45b6b19aee77a64eb1b44afb"
   }
 ]
