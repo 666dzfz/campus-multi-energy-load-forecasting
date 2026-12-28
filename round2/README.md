@@ -14,7 +14,12 @@ Use a fresh checkout. The preparation step extracts the original fitting scripts
 
     python round2/prepare_kit.py
 
-Place the 2020–2022 load and weather workbooks from [Figshare v2](https://doi.org/10.6084/m9.figshare.24978645.v2) in round2/kitakyushu/loads and round2/kitakyushu/weather. Follow the original Kitakyushu environment instructions for fitting (NumPy, pandas, scikit-learn, openpyxl).
+Place the 2020–2022 load and weather workbooks from [Figshare v2](https://doi.org/10.6084/m9.figshare.24978645.v2) in round2/kitakyushu/loads and round2/kitakyushu/weather. The Windows reference environment for the Kitakyushu fits used Python 3.13.5, NumPy 2.1.3, SciPy 1.15.3, pandas 2.2.3, scikit-learn 1.6.1, openpyxl 3.1.5 and Intel MKL 2023.1 (14 BLAS threads). Run Kitakyushu in a separate shell from the ASU pipeline. On the reference machine the single-thread ASU settings changed the last digits of the iterative Ridge scores. In PowerShell set the following before fitting:
+
+    $env:MKL_NUM_THREADS='14'
+    $env:OMP_NUM_THREADS='20'
+
+Run these commands from the repository root:
 
     python round2/kitakyushu/run_2022_frozen_test_once.py
     python round2/kit_compare.py

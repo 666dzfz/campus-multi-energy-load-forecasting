@@ -30,15 +30,21 @@ The sensitivity analysis varies the loss function, ε, L2 penalty, temperature t
 
 ### Kitakyushu
 
-Download the [energy-station workbooks from Figshare, version 2](https://doi.org/10.6084/m9.figshare.24978645) and extract the [reproduction bundle](kitakyushu_reproduction_bundle.zip). Follow the directory layout in its README. The scripts select settings on rolling windows in 2021 and evaluate forecasts from January through October 2022. The bundle includes the archived JMA GSM temperature fields.
+Download the [energy-station workbooks from Figshare, version 2](https://doi.org/10.6084/m9.figshare.24978645.v2) and extract the [reproduction bundle](kitakyushu_reproduction_bundle.zip). Follow the directory layout in its README. The scripts select settings on rolling windows in 2021 and evaluate forecasts from January through October 2022. The bundle includes the archived JMA GSM temperature fields.
 
 ## Run the ASU experiments
 
-The experiments used Python 3.7.1 and the versions in [requirements.txt](requirements.txt). The repository includes [model definitions](test_model), [network layers](layers), [masking utilities](utils), the four fixed blend settings and 74 archived Open-Meteo GFS responses. Run this offline check from the repository root to verify the files and exercise nine models on synthetic input at each horizon.
+The experiments used Python 3.7.1 and the versions in [requirements.txt](requirements.txt). The repository includes [model definitions](test_model), [network layers](layers), [masking utilities](utils), the four fixed blend settings and 74 archived Open-Meteo GFS responses for training and validation, plus one later-period file. Run this offline check from the repository root to verify the files and exercise nine models on synthetic input at each horizon.
 
 ```sh
 python verify_asu.py
 ```
+
+If the legacy Windows environment reports a NumPy DLL error, preload PyTorch as the pipeline does. For example, in PowerShell run the baseline check as follows:
+
+~~~powershell
+python -c 'import torch,sys,runpy;sys.argv.pop(0);runpy.run_path(sys.argv[0],run_name="__main__")' run_fair_neural_baseline_tuning.py --datasets main --horizons 24 --models dlinear nlinear segrnn itransformer patchtst gru timemixer --check-only
+~~~
 
 ### Study inputs and reproduction
 
@@ -53,7 +59,7 @@ python verify_asu.py --inputs
 python run_asu_pipeline.py
 ```
 
-For the seven 24 h historical baselines in Table 6, verify the training and validation splits with the following command. Remove `--check-only` to train.
+For the seven 24 h historical baselines in Table 11, verify the training and validation splits with the following command. Remove `--check-only` to train.
 
 ```sh
 python run_fair_neural_baseline_tuning.py --datasets main --horizons 24 --models dlinear nlinear segrnn itransformer patchtst gru timemixer --check-only

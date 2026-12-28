@@ -405,7 +405,7 @@
   },
   {
     "name": "README.md",
-    "sha256": "c172f13b8179c88bb4519cfdb80cf0663f0c6b5c3c3cc270964bd8137e0dfe90"
+    "sha256": "242b37b7255aaced797faa2a90c8855a54150a2cee8a8f4f15f941f828264d4d"
   },
   {
     "name": "requirements.txt",
@@ -574,5 +574,25 @@
   {
     "name": "data/asu_processed.csv",
     "sha256": "d00f3e0d14dcc13ba6e1a1e57f1157bbeee77afe45b6b19aee77a64eb1b44afb"
+  },
+  {
+    "name": "round2/README.md",
+    "sha256": "2bf695185aa488cf81cc260cadeb10944964440a03ac9dcb8139b8db0ff1cb8f"
+  },
+  {
+    "name": "round2/prepare_kit.py",
+    "sha256": "1dbb974bdb38e11732287b765ad3ecd7ccb4bda9285e42f6d38348a7709c6466"
+  },
+  {
+    "name": "round2/kit_compare.py",
+    "sha256": "17b1a353febe62fb5af006ba187690d98eddc9edca16d1ac63c6cccb97f318d7"
+  },
+  {
+    "name": "round2/asu_later.py",
+    "sha256": "2d2a7eea687ad68a63256804a36aaef70573994a28322c1422719c164941443d"
+  },
+  {
+    "name": "round2/gfs_later.json",
+    "sha256": "c87d71f291c06082528d85d7251e6487e9c5010a601d907d6ab73c788c856118"
   }
 ]
