@@ -1,0 +1,246 @@
+{
+  "definition": "CV(RMSE)=100*RMSE/mean(y); NMBE=100*mean(y-yhat)/mean(y); p=0 for held-out scoring. A positive NMBE indicates underprediction.",
+  "aggregation": "All overlapping forecast-origin/lead pairs, as in manuscript MAE/RMSE. The hourly calibration cutoffs are reference values, not a certification of forecast quality.",
+  "hourly_calibration_reference": {
+    "cv_rmse_percent": 30,
+    "absolute_nmbe_percent": 10
+  },
+  "horizons": {
+    "24": {
+      "forecast_origins": 4548,
+      "forecast_leads": 24,
+      "source_archive": "h24_conservative_lead_validation/validation_predictions.npz",
+      "methods": {
+        "Historical Ridge": {
+          "Electricity": {
+            "n_origin_lead_pairs": 109152,
+            "mean_observation_processed_units": 16737.000946318047,
+            "mae_processed_units": 1023.4436847242329,
+            "rmse_processed_units": 1529.9860040350052,
+            "cv_rmse_percent": 9.141339054363769,
+            "nmbe_percent": -2.0106323270517206
+          },
+          "Cooling": {
+            "n_origin_lead_pairs": 109152,
+            "mean_observation_processed_units": 29910.022336005597,
+            "mae_processed_units": 1692.0037958867078,
+            "rmse_processed_units": 2371.041234701195,
+            "cv_rmse_percent": 7.927246620096779,
+            "nmbe_percent": -0.5381779014472592
+          },
+          "Heating": {
+            "n_origin_lead_pairs": 109152,
+            "mean_observation_processed_units": 1710.8191602803313,
+            "mae_processed_units": 97.11053844155117,
+            "rmse_processed_units": 140.53734373560815,
+            "cv_rmse_percent": 8.214622971172476,
+            "nmbe_percent": -0.6676603616476435
+          }
+        },
+        "Weekly residual head": {
+          "Electricity": {
+            "n_origin_lead_pairs": 109152,
+            "mean_observation_processed_units": 16737.000946318047,
+            "mae_processed_units": 968.6512786300112,
+            "rmse_processed_units": 1499.176675025128,
+            "cv_rmse_percent": 8.957259904767644,
+            "nmbe_percent": -0.6182305608387823
+          },
+          "Cooling": {
+            "n_origin_lead_pairs": 109152,
+            "mean_observation_processed_units": 29910.022336005597,
+            "mae_processed_units": 1622.2879096693148,
+            "rmse_processed_units": 2288.3886628763894,
+            "cv_rmse_percent": 7.6509092409524335,
+            "nmbe_percent": 1.2568752252962834
+          },
+          "Heating": {
+            "n_origin_lead_pairs": 109152,
+            "mean_observation_processed_units": 1710.8191602803313,
+            "mae_processed_units": 85.59542626060606,
+            "rmse_processed_units": 121.84475845117957,
+            "cv_rmse_percent": 7.122012734017682,
+            "nmbe_percent": -1.3661574294318681
+          }
+        }
+      }
+    },
+    "48": {
+      "forecast_origins": 4500,
+      "forecast_leads": 48,
+      "source_archive": "conservative_lead_multihorizon_validation/h48/validation_predictions.npz",
+      "methods": {
+        "Historical Ridge": {
+          "Electricity": {
+            "n_origin_lead_pairs": 216000,
+            "mean_observation_processed_units": 16718.03338551128,
+            "mae_processed_units": 1345.0411067961638,
+            "rmse_processed_units": 1934.161147324724,
+            "cv_rmse_percent": 11.569310233588652,
+            "nmbe_percent": -3.3860693463362703
+          },
+          "Cooling": {
+            "n_origin_lead_pairs": 216000,
+            "mean_observation_processed_units": 29905.024049144227,
+            "mae_processed_units": 2153.9065010094064,
+            "rmse_processed_units": 2944.3082593601143,
+            "cv_rmse_percent": 9.845530485184042,
+            "nmbe_percent": -1.1818580682213158
+          },
+          "Heating": {
+            "n_origin_lead_pairs": 216000,
+            "mean_observation_processed_units": 1710.606333073351,
+            "mae_processed_units": 120.07506639092776,
+            "rmse_processed_units": 176.49375900325558,
+            "cv_rmse_percent": 10.317614029065302,
+            "nmbe_percent": -1.140553488925399
+          }
+        },
+        "Weekly residual head": {
+          "Electricity": {
+            "n_origin_lead_pairs": 216000,
+            "mean_observation_processed_units": 16718.03338551128,
+            "mae_processed_units": 1292.4858844464186,
+            "rmse_processed_units": 1989.0393504351234,
+            "cv_rmse_percent": 11.89756776152229,
+            "nmbe_percent": -1.473220843832376
+          },
+          "Cooling": {
+            "n_origin_lead_pairs": 216000,
+            "mean_observation_processed_units": 29905.024049144227,
+            "mae_processed_units": 2202.9146121430213,
+            "rmse_processed_units": 3153.4393665520065,
+            "cv_rmse_percent": 10.54484812107097,
+            "nmbe_percent": 1.0102181233032252
+          },
+          "Heating": {
+            "n_origin_lead_pairs": 216000,
+            "mean_observation_processed_units": 1710.606333073351,
+            "mae_processed_units": 118.46912301031035,
+            "rmse_processed_units": 175.20691531843536,
+            "cv_rmse_percent": 10.242386686576266,
+            "nmbe_percent": -2.3887359554294654
+          }
+        }
+      }
+    },
+    "72": {
+      "forecast_origins": 4452,
+      "forecast_leads": 72,
+      "source_archive": "conservative_lead_multihorizon_validation/h72/validation_predictions.npz",
+      "methods": {
+        "Historical Ridge": {
+          "Electricity": {
+            "n_origin_lead_pairs": 320544,
+            "mean_observation_processed_units": 16699.139156906036,
+            "mae_processed_units": 1556.3952517057521,
+            "rmse_processed_units": 2176.0219796449023,
+            "cv_rmse_percent": 13.030743436526155,
+            "nmbe_percent": -4.251920627243399
+          },
+          "Cooling": {
+            "n_origin_lead_pairs": 320544,
+            "mean_observation_processed_units": 29900.135477319036,
+            "mae_processed_units": 2509.79455733477,
+            "rmse_processed_units": 3355.1626550474543,
+            "cv_rmse_percent": 11.22122893922182,
+            "nmbe_percent": -1.3623986537514132
+          },
+          "Heating": {
+            "n_origin_lead_pairs": 320544,
+            "mean_observation_processed_units": 1710.4671461194423,
+            "mae_processed_units": 139.5489410271858,
+            "rmse_processed_units": 205.67504900790658,
+            "cv_rmse_percent": 12.024495733491523,
+            "nmbe_percent": -1.7258612213617834
+          }
+        },
+        "Weekly residual head": {
+          "Electricity": {
+            "n_origin_lead_pairs": 320544,
+            "mean_observation_processed_units": 16699.139156906036,
+            "mae_processed_units": 1539.055518492882,
+            "rmse_processed_units": 2296.047849023885,
+            "cv_rmse_percent": 13.749498267246548,
+            "nmbe_percent": -2.2669284925725566
+          },
+          "Cooling": {
+            "n_origin_lead_pairs": 320544,
+            "mean_observation_processed_units": 29900.135477319036,
+            "mae_processed_units": 2608.8730250047524,
+            "rmse_processed_units": 3666.6690374301834,
+            "cv_rmse_percent": 12.26305158453734,
+            "nmbe_percent": 1.2872034514671122
+          },
+          "Heating": {
+            "n_origin_lead_pairs": 320544,
+            "mean_observation_processed_units": 1710.4671461194423,
+            "mae_processed_units": 142.09091761165445,
+            "rmse_processed_units": 210.06722469252387,
+            "cv_rmse_percent": 12.281277963689973,
+            "nmbe_percent": -3.3812425562699007
+          }
+        }
+      }
+    },
+    "96": {
+      "forecast_origins": 4404,
+      "forecast_leads": 96,
+      "source_archive": "conservative_lead_multihorizon_validation/h96/validation_predictions.npz",
+      "methods": {
+        "Historical Ridge": {
+          "Electricity": {
+            "n_origin_lead_pairs": 422784,
+            "mean_observation_processed_units": 16680.574328409057,
+            "mae_processed_units": 1695.413636629781,
+            "rmse_processed_units": 2328.474228554038,
+            "cv_rmse_percent": 13.959196983933351,
+            "nmbe_percent": -4.740035352639748
+          },
+          "Cooling": {
+            "n_origin_lead_pairs": 422784,
+            "mean_observation_processed_units": 29891.23373270601,
+            "mae_processed_units": 2760.6157444098567,
+            "rmse_processed_units": 3636.000634497276,
+            "cv_rmse_percent": 12.164103586393235,
+            "nmbe_percent": -1.0500477301102493
+          },
+          "Heating": {
+            "n_origin_lead_pairs": 422784,
+            "mean_observation_processed_units": 1710.7602742683403,
+            "mae_processed_units": 152.46880341481176,
+            "rmse_processed_units": 225.4635474134937,
+            "cv_rmse_percent": 13.179143261899753,
+            "nmbe_percent": -1.9273414340389508
+          }
+        },
+        "Weekly residual head": {
+          "Electricity": {
+            "n_origin_lead_pairs": 422784,
+            "mean_observation_processed_units": 16680.574328409057,
+            "mae_processed_units": 1666.2455320515576,
+            "rmse_processed_units": 2427.7214791220576,
+            "cv_rmse_percent": 14.554183994656295,
+            "nmbe_percent": -2.7497549103171366
+          },
+          "Cooling": {
+            "n_origin_lead_pairs": 422784,
+            "mean_observation_processed_units": 29891.23373270601,
+            "mae_processed_units": 2927.6448880755524,
+            "rmse_processed_units": 3991.4628907386495,
+            "cv_rmse_percent": 13.353289216601727,
+            "nmbe_percent": 2.3881935089534765
+          },
+          "Heating": {
+            "n_origin_lead_pairs": 422784,
+            "mean_observation_processed_units": 1710.7602742683403,
+            "mae_processed_units": 153.93286039333572,
+            "rmse_processed_units": 225.4392215119813,
+            "cv_rmse_percent": 13.177721326759086,
+            "nmbe_percent": -3.9771748856982128
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "horizon_h": 24,
+    "origins": 4548,
+    "point_difference_pp": 0.3320948717321312,
+    "paired_moving_block_95pct_interval_pp": [
+      0.26532186023384463,
+      0.41290881030643134
+    ],
+    "block_origins": 168,
+    "bootstrap_draws": 2000,
+    "source_sha256": "c6bc4df8764bd54fa2cb722e1df64fb0c442a3ee7b447e4bc9f7b0140e3a2341",
+    "control_sha256": "89f891f647dcb15e0ac7f66f23615220e6c74d176b3c4b6d7445c33cc689eb68",
+    "historical_sha256": "09be2606ab2a4b7aff29038078c31ca8173ba1818611533866c700343e08f055",
+    "frozen_weight": 1.0
+  },
+  {
+    "horizon_h": 48,
+    "origins": 4500,
+    "point_difference_pp": 0.3040985342603265,
+    "paired_moving_block_95pct_interval_pp": [
+      0.21024733274301427,
+      0.4249170215724041
+    ],
+    "block_origins": 168,
+    "bootstrap_draws": 2000,
+    "source_sha256": "201042fba8b7bd7d5ed68dd9929a40d362ef1753cb149032ce296bfb0c0de056",
+    "control_sha256": "ba475c5f60b4276f617865ccbd2c1ff2a1678ef1b63ac77542fe1ed1143cc0d3",
+    "historical_sha256": "dda109adb232bb7ba420dd9153fedecc3e7e2ee6e34a4a4783512bbf6d3af9b0",
+    "frozen_weight": 0.75
+  },
+  {
+    "horizon_h": 72,
+    "origins": 4452,
+    "point_difference_pp": 0.21426122576056927,
+    "paired_moving_block_95pct_interval_pp": [
+      0.12056679185592176,
+      0.3181940865219952
+    ],
+    "block_origins": 168,
+    "bootstrap_draws": 2000,
+    "source_sha256": "ff08b33dae0645250dba5e6350ea995c18f7dd4a03918a94b6ffa0066e281e3f",
+    "control_sha256": "0ea72c5fccd8fc1bf1093997a6038f38a654f2147759392d3a0e1ed1a145ce23",
+    "historical_sha256": "28cfcb1a075127cde0a94153f00e73e849c30fe9e266f9c21a7a8c0cb4c8c662",
+    "frozen_weight": 0.75
+  },
+  {
+    "horizon_h": 96,
+    "origins": 4404,
+    "point_difference_pp": 0.15539156487233546,
+    "paired_moving_block_95pct_interval_pp": [
+      0.034610139045670875,
+      0.2829305470168148
+    ],
+    "block_origins": 168,
+    "bootstrap_draws": 2000,
+    "source_sha256": "2c0ca77f55aa0f7383546e93f280ca9374064f3687d1fe75c7db40953b8abc7b",
+    "control_sha256": "6457440600cb87c711a31c03f27112aeb1c373d70f5fedc4ec7d7864213ff2ea",
+    "historical_sha256": "f1927030ba0bd31a59f60387a24dcc9da77c7c41319f10d9392fc11b96636c6f",
+    "frozen_weight": 0.75
+  }
+]

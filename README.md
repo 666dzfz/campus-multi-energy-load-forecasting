@@ -4,6 +4,8 @@ Research code and results for *Applied Sciences* manuscript `applsci-4736116`.
 
 The model starts with the electricity, cooling or heating value recorded at the same hour one week earlier. A separate linear regression estimates the correction for each energy series and forecast hour. The experiments compare 24, 48, 72 and 96 h forecasts at ASU Tempe and Kitakyushu.
 
+[Reproduction guide](REPRODUCE.md) | [Supplement S1, Table 4](Supplement_S1/) | [Supplement S2, Table 9](Supplement_S2/) | [Additional analyses](analysis/)
+
 [Additional comparisons](round2/README.md) · [Kitakyushu baselines and zero clipping](round2/kit_results.json) · [ASU later period](round2/asu_results.json)
 
 ## Explore the results
